@@ -1,18 +1,18 @@
 {
  "user": "sales-gb",
- "generated_at": "2026-12-21T15:23:51+00:00",
+ "generated_at": "2026-12-22T14:01:30+00:00",
  "range": {
   "from": "2025-12-21",
-  "to": "2026-12-21"
+  "to": "2026-12-22"
  },
- "total": 5745,
- "current_streak": 133,
- "longest_streak": 133,
+ "total": 5774,
+ "current_streak": 135,
+ "longest_streak": 135,
  "best_day": {
   "date": "2026-11-26",
   "count": 199
  },
- "active_days": 287,
+ "active_days": 289,
  "days": [
   {
    "date": "2025-12-21",
@@ -1841,8 +1841,13 @@
   },
   {
    "date": "2026-12-21",
-   "count": 0,
-   "level": 0
+   "count": 18,
+   "level": 1
+  },
+  {
+   "date": "2026-12-22",
+   "count": 11,
+   "level": 1
   }
  ]
 }
